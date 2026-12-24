@@ -18,8 +18,7 @@
 # ignore dev files
 jest.config.*
 .commitlintrc.json
-.eslintignore 
-.eslintrc.json     
+eslint.config.mjs
 /.github
 tsconfig.json
 

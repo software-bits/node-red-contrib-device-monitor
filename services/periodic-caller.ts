@@ -1,6 +1,5 @@
 import { SubscribeMachine } from './subscribe-machine';
 
-// eslint-disable-next-line no-unused-vars
 export class PeriodicCaller extends SubscribeMachine<(iteration: number) => void | Promise<void>> {
   private iteration: number;
 
@@ -8,7 +7,6 @@ export class PeriodicCaller extends SubscribeMachine<(iteration: number) => void
 
   private active: boolean;
 
-  // eslint-disable-next-line no-unused-vars
   constructor(private readonly interval: number) {
     super();
     this.iteration = 0;

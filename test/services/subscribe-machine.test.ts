@@ -47,7 +47,7 @@ describe('subscribe-machine', () => {
     const subscribeMachine = new SubscribeMachine();
     subscribeMachine.subscribe(subscriber);
     const args = ['argument-a', 1, null];
-    await expect(() => subscribeMachine.callSubscribers(...args)).rejects.toThrowError('Failed execution: ERROR');
+    await expect(() => subscribeMachine.callSubscribers(...args)).rejects.toThrow('Failed execution: ERROR');
     expect(subscriber).toHaveBeenCalledTimes(1);
     expect(subscriber).toHaveBeenCalledWith(...args);
   });

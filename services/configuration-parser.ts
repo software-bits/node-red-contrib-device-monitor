@@ -19,7 +19,7 @@ export class ConfigurationParser {
     let parsed;
     try {
       parsed = JSON.parse(config);
-    } catch(_) {
+    } catch {
       throw new InvalidConfigurationError();
     }
     if (!Array.isArray(parsed)) {

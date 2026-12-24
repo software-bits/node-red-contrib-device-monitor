@@ -1,4 +1,4 @@
-import { sleep } from 'ts-workmate';
+import { setTimeout as sleep } from 'node:timers/promises';
 import { PeriodicCaller } from '../../services/periodic-caller';
 
 describe('periodic caller', () => {

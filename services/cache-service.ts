@@ -1,4 +1,4 @@
-export class CacheService<T extends unknown> {
+export class CacheService<T> {
   private nextCheck: number;
 
   private cache: Promise<T> | undefined;

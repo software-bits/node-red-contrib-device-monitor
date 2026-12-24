@@ -18,13 +18,13 @@ describe('configuration-parser', () => {
       }
     ];
     expect(ConfigurationParser.parseAndValidateDeviceConfiguration(
-      JSON.stringify(config))
-    ).toStrictEqual(config);
+      JSON.stringify(config)
+)).toStrictEqual(config);
   });
   it('parses intervalSeconds configuration', () => {
     expect(ConfigurationParser.parseAndValidateIntervalSeconds(
-      '5')
-    ).toStrictEqual(5);
+      '5'
+)).toStrictEqual(5);
   });
   it('Throws error on non-number intervalSeconds configuration', () => {
     expectError(ConfigurationParser.parseAndValidateIntervalSeconds, '5a', 'Invalid configuration: No valid "intervalSeconds" found.');

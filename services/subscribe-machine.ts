@@ -1,6 +1,6 @@
 import { ExecutionError } from '../errors/execution-error';
 
-// eslint-disable-next-line no-unused-vars
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
 export class SubscribeMachine <Subscriber extends (...args: any[]) => any> {
   private subscribers: Subscriber[];
 

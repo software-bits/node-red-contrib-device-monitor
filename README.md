@@ -3,10 +3,14 @@ Device monitor is a node-red plugin that pings all devices on your local network
 Ping result will be used to check whether device is active, arp result whether device is connected.
 
 ## Installation
+Requires Node.js 22 or later.
+
 Run the following command in your `.node-red/` directory:
 ```bash
 npm install node-red-contrib-device-monitor
 ```
+
+After restarting Node-RED, look for `device-monitor` in the **Network** category.
 
 ## Setup node
 ### intervalSeconds
